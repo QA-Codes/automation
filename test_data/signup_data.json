@@ -1,0 +1,66 @@
+[
+  {
+    "name": "valid",
+    "email": "<unique>",
+    "password": "Test@1234",
+    "confirm_password": "Test@1234",
+    "expected": "success",
+    "check_terms": true,
+    "check_age": true
+  },
+  {
+    "name": "invalid_email",
+    "email": "invalid-email",
+    "password": "Test@1234",
+    "confirm_password": "Test@1234",
+    "expected": "Invalid email",
+    "check_terms": true,
+    "check_age": true
+  },
+  {
+    "name": "empty",
+    "email": "",
+    "password": "",
+    "confirm_password": "",
+    "expected": "Fields required",
+    "check_terms": true,
+    "check_age": true
+  },
+  {
+    "name": "terms_not_checked",
+    "email": "<unique>",
+    "password": "Test@1234",
+    "confirm_password": "Test@1234",
+    "expected": "Please accept terms",
+    "check_terms": false,
+    "check_age": true
+  },
+  {
+    "name": "age_not_checked",
+    "email": "<unique>",
+    "password": "Test@1234",
+    "confirm_password": "Test@1234",
+    "expected": "Please confirm age",
+    "check_terms": true,
+    "check_age": false
+  },
+  {
+    "name": "password_mismatch",
+    "email": "<unique>",
+    "password": "Test@1234",
+    "confirm_password": "Different@1234",
+    "expected": "Passwords do not match",
+    "check_terms": true,
+    "check_age": true
+  },
+  {
+    "name": "weak_password",
+    "email": "<unique>",
+    "password": "123",
+    "confirm_password": "123",
+    "expected": "Password too weak",
+    "check_terms": true,
+    "check_age": true
+  }
+]
+

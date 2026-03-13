@@ -1,0 +1,18 @@
+[{
+  "valid": {
+    "email": "rakesh.ahuja@grepruby.io",
+    "password": "Test@1234"
+  },
+  "invalid_email": {
+    "email": "rakesh.ahuja@grepr.io",
+    "password": "Test@1234"
+  },
+  "invalid_password": {
+    "email": "rakesh.ahuja@grepruby.io",
+    "password": "Test@1235"
+  },
+  "empty": {
+    "email": "",
+    "password": ""
+  }
+}]
